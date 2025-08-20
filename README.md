@@ -20,11 +20,16 @@ This project implements text summarization using various pre-trained transformer
 
 ## Installation
 
-1. Clone the repository
+1. Clone the repository:
+```bash
+git clone https://github.com/R2Vve/Text-Summarization-Using-Pre-trained-Models.git
+cd Text-Summarization-Using-Pre-trained-Models
+```
+
 2. Install the required packages:
 
 ```bash
-pip install torch transformers pandas numpy datasets rouge-score nltk tqdm
+pip install -r requirements.txt
 ```
 
 ## Usage
